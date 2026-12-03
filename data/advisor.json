@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T04:00:21.990945+09:00",
+  "generated_at": "2026-12-03T23:03:50.079029+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 294080.0,
-    "total_pl": -556820.0,
-    "total_pl_pct": -65.44,
-    "health_score": 0,
-    "total_recovery_if_sell": 249480.0,
+    "total_value": 294800.0,
+    "total_pl": -556100.0,
+    "total_pl_pct": -65.35,
+    "health_score": 20,
+    "total_recovery_if_sell": 250100.0,
     "expected_gain_3m": 0,
     "expected_gain_3m_high": 0
   },
@@ -33,34 +33,34 @@
       "name": "JHD",
       "avg_price": 207.0,
       "shares": 2200,
-      "current": 73.0,
+      "current": 86.0,
       "cost_total": 455400.0,
-      "value_total": 160600.0,
+      "value_total": 189200.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-64.7%。元本回復に+184%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 160600.0,
+      "reason": "-58.5%。元本回復に+141%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 189200.0,
       "color": "red",
-      "pl_total": -294800.0,
-      "pl_pct": -64.73429951690821
+      "pl_total": -266200.0,
+      "pl_pct": -58.454106280193244
     },
     {
       "code": "3664",
       "name": "WIZE",
       "avg_price": 65.0,
       "shares": 500,
-      "current": 17.0,
+      "current": 15.0,
       "cost_total": 32500.0,
-      "value_total": 8500.0,
+      "value_total": 7500.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-73.8%。元本回復に+282%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 8500.0,
+      "reason": "-76.9%。元本回復に+333%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 7500.0,
       "color": "red",
-      "pl_total": -24000.0,
-      "pl_pct": -73.84615384615385
+      "pl_total": -25000.0,
+      "pl_pct": -76.92307692307693
     },
     {
       "code": "4564",
@@ -80,37 +80,20 @@
       "pl_pct": -44.44444444444444
     },
     {
-      "code": "7201",
-      "name": "日産自",
-      "avg_price": 426.0,
-      "shares": 100,
-      "current": 269.8,
-      "cost_total": 42600.0,
-      "value_total": 26980.0,
-      "action": "SELL_ALL",
-      "label": "🚨 即損切り (全株)",
-      "priority": 1,
-      "reason": "-36.7%。元本回復に+58%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 26980.0,
-      "color": "red",
-      "pl_total": -15619.999999999998,
-      "pl_pct": -36.666666666666664
-    },
-    {
       "code": "2337",
       "name": "いちご",
       "avg_price": 356.0,
       "shares": 100,
-      "current": 446.0,
+      "current": 447.0,
       "cost_total": 35600.0,
-      "value_total": 44600.0,
+      "value_total": 44700.0,
       "action": "HOLD_WATCH",
       "label": "👀 保有・利確待ち",
       "priority": 5,
-      "reason": "+25.3%。+30%到達でTRIM",
+      "reason": "+25.6%。+30%到達でTRIM",
       "color": "blue",
-      "pl_total": 9000.0,
-      "pl_pct": 25.280898876404496
+      "pl_total": 9100.0,
+      "pl_pct": 25.56179775280899
     },
     {
       "code": "5103",
@@ -141,6 +124,20 @@
       "color": "gray"
     },
     {
+      "code": "7201",
+      "name": "日産自",
+      "avg_price": 426.0,
+      "shares": 100,
+      "current": null,
+      "cost_total": 42600.0,
+      "value_total": 0,
+      "action": "DATA_NA",
+      "label": "❓ データ無し",
+      "priority": 99,
+      "reason": "価格データ取得不可",
+      "color": "gray"
+    },
+    {
       "code": "7527",
       "name": "システムソフト",
       "avg_price": 78.0,
@@ -156,5 +153,5 @@
     }
   ],
   "recommended_buys": [],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約249,480円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約250,100円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
 }
