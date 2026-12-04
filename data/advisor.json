@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T07:42:39.020003+09:00",
+  "generated_at": "2026-12-04T17:32:28.091672+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 294800.0,
-    "total_pl": -556100.0,
-    "total_pl_pct": -65.35,
+    "total_value": 296700.0,
+    "total_pl": -554200.0,
+    "total_pl_pct": -65.13,
     "health_score": 20,
-    "total_recovery_if_sell": 250100.0,
+    "total_recovery_if_sell": 252300.0,
     "expected_gain_3m": 0,
     "expected_gain_3m_high": 0
   },
@@ -33,17 +33,17 @@
       "name": "JHD",
       "avg_price": 207.0,
       "shares": 2200,
-      "current": 86.0,
+      "current": 87.0,
       "cost_total": 455400.0,
-      "value_total": 189200.0,
+      "value_total": 191400.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-58.5%。元本回復に+141%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 189200.0,
+      "reason": "-58.0%。元本回復に+138%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 191400.0,
       "color": "red",
-      "pl_total": -266200.0,
-      "pl_pct": -58.454106280193244
+      "pl_total": -264000.0,
+      "pl_pct": -57.971014492753625
     },
     {
       "code": "3664",
@@ -84,16 +84,16 @@
       "name": "いちご",
       "avg_price": 356.0,
       "shares": 100,
-      "current": 447.0,
+      "current": 444.0,
       "cost_total": 35600.0,
-      "value_total": 44700.0,
+      "value_total": 44400.0,
       "action": "HOLD_WATCH",
       "label": "👀 保有・利確待ち",
       "priority": 5,
-      "reason": "+25.6%。+30%到達でTRIM",
+      "reason": "+24.7%。+30%到達でTRIM",
       "color": "blue",
-      "pl_total": 9100.0,
-      "pl_pct": 25.56179775280899
+      "pl_total": 8800.0,
+      "pl_pct": 24.719101123595504
     },
     {
       "code": "5103",
@@ -153,5 +153,5 @@
     }
   ],
   "recommended_buys": [],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約250,100円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約252,300円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
 }
