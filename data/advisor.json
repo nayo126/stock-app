@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T12:56:37.321145+09:00",
+  "generated_at": "2026-12-07T14:02:31.231813+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 324260.0,
-    "total_pl": -526640.0,
-    "total_pl_pct": -61.89,
+    "total_value": 323580.0,
+    "total_pl": -527320.0,
+    "total_pl_pct": -61.97,
     "health_score": 0,
-    "total_recovery_if_sell": 279760.0,
-    "expected_gain_3m": 13534.0,
-    "expected_gain_3m_high": 67309.0
+    "total_recovery_if_sell": 279480.0,
+    "expected_gain_3m": 0,
+    "expected_gain_3m_high": 0
   },
   "judgments": [
     {
@@ -16,34 +16,34 @@
       "name": "キタハマキャピタル",
       "avg_price": 28.0,
       "shares": 700,
-      "current": 11.0,
+      "current": 12.0,
       "cost_total": 19600.0,
-      "value_total": 7700.0,
+      "value_total": 8400.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-60.7%。元本回復に+155%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 7700.0,
+      "reason": "-57.1%。元本回復に+133%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 8400.0,
       "color": "red",
-      "pl_total": -11900.0,
-      "pl_pct": -60.71428571428571
+      "pl_total": -11200.0,
+      "pl_pct": -57.14285714285714
     },
     {
       "code": "2721",
       "name": "JHD",
       "avg_price": 207.0,
       "shares": 2200,
-      "current": 86.0,
+      "current": 87.0,
       "cost_total": 455400.0,
-      "value_total": 189200.0,
+      "value_total": 191400.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-58.5%。元本回復に+141%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 189200.0,
+      "reason": "-58.0%。元本回復に+138%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 191400.0,
       "color": "red",
-      "pl_total": -266200.0,
-      "pl_pct": -58.454106280193244
+      "pl_total": -264000.0,
+      "pl_pct": -57.971014492753625
     },
     {
       "code": "3664",
@@ -67,67 +67,67 @@
       "name": "OTS",
       "avg_price": 27.0,
       "shares": 3000,
-      "current": 16.0,
+      "current": 15.0,
       "cost_total": 81000.0,
-      "value_total": 48000.0,
+      "value_total": 45000.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-40.7%。元本回復に+69%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 48000.0,
+      "reason": "-44.4%。元本回復に+80%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 45000.0,
       "color": "red",
-      "pl_total": -33000.0,
-      "pl_pct": -40.74074074074074
+      "pl_total": -36000.0,
+      "pl_pct": -44.44444444444444
     },
     {
       "code": "7201",
       "name": "日産自",
       "avg_price": 426.0,
       "shares": 100,
-      "current": 236.6,
+      "current": 235.8,
       "cost_total": 42600.0,
-      "value_total": 23660.0,
+      "value_total": 23580.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-44.5%。元本回復に+80%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 23660.0,
+      "reason": "-44.6%。元本回復に+81%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 23580.0,
       "color": "red",
-      "pl_total": -18940.0,
-      "pl_pct": -44.460093896713616
+      "pl_total": -19020.0,
+      "pl_pct": -44.64788732394366
     },
     {
       "code": "7527",
       "name": "システムソフト",
       "avg_price": 78.0,
       "shares": 100,
-      "current": 42.0,
+      "current": 41.0,
       "cost_total": 7800.0,
-      "value_total": 4200.0,
+      "value_total": 4100.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-46.2%。元本回復に+86%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 4200.0,
+      "reason": "-47.4%。元本回復に+90%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 4100.0,
       "color": "red",
-      "pl_total": -3600.0,
-      "pl_pct": -46.15384615384615
+      "pl_total": -3700.0,
+      "pl_pct": -47.43589743589743
     },
     {
       "code": "2337",
       "name": "いちご",
       "avg_price": 356.0,
       "shares": 100,
-      "current": 445.0,
+      "current": 441.0,
       "cost_total": 35600.0,
-      "value_total": 44500.0,
+      "value_total": 44100.0,
       "action": "HOLD_WATCH",
       "label": "👀 保有・利確待ち",
       "priority": 5,
-      "reason": "+25.0%。+30%到達でTRIM",
+      "reason": "+23.9%。+30%到達でTRIM",
       "color": "blue",
-      "pl_total": 8900.0,
-      "pl_pct": 25.0
+      "pl_total": 8500.0,
+      "pl_pct": 23.876404494382022
     },
     {
       "code": "5103",
@@ -158,96 +158,6 @@
       "color": "gray"
     }
   ],
-  "recommended_buys": [
-    {
-      "code": "4568",
-      "name": "第一三共",
-      "tier": "A",
-      "category": "STOCKS_MAIN",
-      "current": 2992.5,
-      "forecast_3m_mid": 3339.0,
-      "forecast_3m_pct": 11.6,
-      "forecast_3m_high": 4125.0,
-      "forecast_3m_high_pct": 37.9,
-      "tags": [
-        "製薬",
-        "ADC"
-      ],
-      "summary": "エンハーツ大成功、ADC評価で株価3倍、アステラス逆転",
-      "buy_shares": 23,
-      "invest_amt": 68827.5,
-      "estimated_3m_value": 76797.0,
-      "estimated_3m_value_high": 94875.0,
-      "expected_gain_3m": 7969.5,
-      "expected_gain_3m_high": 26047.5
-    },
-    {
-      "code": "6501",
-      "name": "日立製作所",
-      "tier": "S",
-      "category": "STOCKS_MAIN",
-      "current": 5675.0,
-      "forecast_3m_mid": 6052.0,
-      "forecast_3m_pct": 6.6,
-      "forecast_3m_high": 7425.0,
-      "forecast_3m_high_pct": 30.8,
-      "tags": [
-        "AI",
-        "電力",
-        "OpenAI提携"
-      ],
-      "summary": "OpenAI戦略提携、Lumada+17%、時価総額30兆円論",
-      "buy_shares": 12,
-      "invest_amt": 68100.0,
-      "estimated_3m_value": 72624.0,
-      "estimated_3m_value_high": 89100.0,
-      "expected_gain_3m": 4524.0,
-      "expected_gain_3m_high": 21000.0
-    },
-    {
-      "code": "8001",
-      "name": "伊藤忠商事",
-      "tier": "A",
-      "category": "STOCKS_UNDER3000",
-      "current": 2338.5,
-      "forecast_3m_mid": 2441.0,
-      "forecast_3m_pct": 4.4,
-      "forecast_3m_high": 2834.0,
-      "forecast_3m_high_pct": 21.2,
-      "tags": [
-        "商社",
-        "累進配当"
-      ],
-      "summary": "バフェット長期保有、累進配当、総還元性向40%",
-      "buy_shares": 29,
-      "invest_amt": 67816.5,
-      "estimated_3m_value": 70789.0,
-      "estimated_3m_value_high": 82186.0,
-      "expected_gain_3m": 2972.5,
-      "expected_gain_3m_high": 14369.5
-    },
-    {
-      "code": "9433",
-      "name": "KDDI",
-      "tier": "A",
-      "category": "STOCKS_UNDER3000",
-      "current": 2837.5,
-      "forecast_3m_mid": 2757.0,
-      "forecast_3m_pct": -2.8,
-      "forecast_3m_high": 3083.0,
-      "forecast_3m_high_pct": 8.6,
-      "tags": [
-        "通信",
-        "高配当"
-      ],
-      "summary": "売上+3.8%、純利益+5.1%、安定増配",
-      "buy_shares": 24,
-      "invest_amt": 68100.0,
-      "estimated_3m_value": 66168.0,
-      "estimated_3m_value_high": 73992.0,
-      "expected_gain_3m": -1932.0,
-      "expected_gain_3m_high": 5892.0
-    }
-  ],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約279,760円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+13,534円の利益期待. 高値ケースなら最大+67,309円."
+  "recommended_buys": [],
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約279,480円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
 }
