@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T20:23:40.400746+09:00",
+  "generated_at": "2026-12-15T00:02:00.928350+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 358110.0,
-    "total_pl": -492790.0,
-    "total_pl_pct": -57.91,
-    "health_score": 0,
-    "total_recovery_if_sell": 334660.0,
-    "expected_gain_3m": 5122.0,
-    "expected_gain_3m_high": 72400.0
+    "total_value": 328700.0,
+    "total_pl": -522200.0,
+    "total_pl_pct": -61.37,
+    "health_score": 25,
+    "total_recovery_if_sell": 305250.0,
+    "expected_gain_3m": 0,
+    "expected_gain_3m_high": 0
   },
   "judgments": [
     {
@@ -50,17 +50,17 @@
       "name": "WIZE",
       "avg_price": 65.0,
       "shares": 500,
-      "current": 15.0,
+      "current": 14.0,
       "cost_total": 32500.0,
-      "value_total": 7500.0,
+      "value_total": 7000.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-76.9%。元本回復に+333%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 7500.0,
+      "reason": "-78.5%。元本回復に+364%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 7000.0,
       "color": "red",
-      "pl_total": -25000.0,
-      "pl_pct": -76.92307692307693
+      "pl_total": -25500.0,
+      "pl_pct": -78.46153846153847
     },
     {
       "code": "4564",
@@ -78,40 +78,6 @@
       "color": "red",
       "pl_total": -39000.0,
       "pl_pct": -48.148148148148145
-    },
-    {
-      "code": "7201",
-      "name": "日産自",
-      "avg_price": 426.0,
-      "shares": 100,
-      "current": 247.1,
-      "cost_total": 42600.0,
-      "value_total": 24710.0,
-      "action": "SELL_ALL",
-      "label": "🚨 即損切り (全株)",
-      "priority": 1,
-      "reason": "-42.0%。元本回復に+72%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 24710.0,
-      "color": "red",
-      "pl_total": -17890.0,
-      "pl_pct": -41.995305164319255
-    },
-    {
-      "code": "7527",
-      "name": "システムソフト",
-      "avg_price": 78.0,
-      "shares": 100,
-      "current": 42.0,
-      "cost_total": 7800.0,
-      "value_total": 4200.0,
-      "action": "SELL_ALL",
-      "label": "🚨 即損切り (全株)",
-      "priority": 1,
-      "reason": "-46.2%。元本回復に+86%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 4200.0,
-      "color": "red",
-      "pl_total": -3600.0,
-      "pl_pct": -46.15384615384615
     },
     {
       "code": "2337",
@@ -157,98 +123,36 @@
       "priority": 99,
       "reason": "価格データ取得不可",
       "color": "gray"
+    },
+    {
+      "code": "7201",
+      "name": "日産自",
+      "avg_price": 426.0,
+      "shares": 100,
+      "current": null,
+      "cost_total": 42600.0,
+      "value_total": 0,
+      "action": "DATA_NA",
+      "label": "❓ データ無し",
+      "priority": 99,
+      "reason": "価格データ取得不可",
+      "color": "gray"
+    },
+    {
+      "code": "7527",
+      "name": "システムソフト",
+      "avg_price": 78.0,
+      "shares": 100,
+      "current": null,
+      "cost_total": 7800.0,
+      "value_total": 0,
+      "action": "DATA_NA",
+      "label": "❓ データ無し",
+      "priority": 99,
+      "reason": "価格データ取得不可",
+      "color": "gray"
     }
   ],
-  "recommended_buys": [
-    {
-      "code": "4568",
-      "name": "第一三共",
-      "tier": "A",
-      "category": "STOCKS_MAIN",
-      "current": 2983.5,
-      "forecast_3m_mid": 3188.0,
-      "forecast_3m_pct": 6.9,
-      "forecast_3m_high": 3944.0,
-      "forecast_3m_high_pct": 32.2,
-      "tags": [
-        "製薬",
-        "ADC"
-      ],
-      "summary": "エンハーツ大成功、ADC評価で株価3倍、アステラス逆転",
-      "buy_shares": 28,
-      "invest_amt": 83538.0,
-      "estimated_3m_value": 89264.0,
-      "estimated_3m_value_high": 110432.0,
-      "expected_gain_3m": 5726.0,
-      "expected_gain_3m_high": 26894.0
-    },
-    {
-      "code": "6501",
-      "name": "日立製作所",
-      "tier": "S",
-      "category": "STOCKS_MAIN",
-      "current": 5415.0,
-      "forecast_3m_mid": 5541.0,
-      "forecast_3m_pct": 2.3,
-      "forecast_3m_high": 6831.0,
-      "forecast_3m_high_pct": 26.1,
-      "tags": [
-        "AI",
-        "電力",
-        "OpenAI提携"
-      ],
-      "summary": "OpenAI戦略提携、Lumada+17%、時価総額30兆円論",
-      "buy_shares": 15,
-      "invest_amt": 81225.0,
-      "estimated_3m_value": 83115.0,
-      "estimated_3m_value_high": 102465.0,
-      "expected_gain_3m": 1890.0,
-      "expected_gain_3m_high": 21240.0
-    },
-    {
-      "code": "1861",
-      "name": "熊谷組",
-      "tier": "S",
-      "category": "STOCKS_UNDER3000",
-      "current": 1257.0,
-      "forecast_3m_mid": 1245.0,
-      "forecast_3m_pct": -1.0,
-      "forecast_3m_high": 1409.0,
-      "forecast_3m_high_pct": 12.1,
-      "tags": [
-        "建設",
-        "高配当"
-      ],
-      "summary": "完工高+6.4%、配当利回り3.46%、建築利益率8.7%",
-      "buy_shares": 66,
-      "invest_amt": 82962.0,
-      "estimated_3m_value": 82170.0,
-      "estimated_3m_value_high": 92994.0,
-      "expected_gain_3m": -792.0,
-      "expected_gain_3m_high": 10032.0
-    },
-    {
-      "code": "6471",
-      "name": "日本精工（NSK）",
-      "tier": "A",
-      "category": "STOCKS_UNDER3000",
-      "current": 1005.5,
-      "forecast_3m_mid": 985.0,
-      "forecast_3m_pct": -2.1,
-      "forecast_3m_high": 1177.0,
-      "forecast_3m_high_pct": 17.1,
-      "tags": [
-        "ロボット",
-        "AI部品"
-      ],
-      "summary": "営業利益+75.2%、フィジカルAI基盤部品",
-      "buy_shares": 83,
-      "invest_amt": 83456.5,
-      "estimated_3m_value": 81755.0,
-      "estimated_3m_value_high": 97691.0,
-      "expected_gain_3m": -1701.5,
-      "expected_gain_3m_high": 14234.5
-    }
-  ],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約334,660円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+5,122円の利益期待. 高値ケースなら最大+72,400円."
+  "recommended_buys": [],
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約305,250円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
 }
