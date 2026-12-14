@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T17:18:54.807601+09:00",
+  "generated_at": "2026-12-14T09:18:45.593102+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 318100.0,
-    "total_pl": -532800.0,
-    "total_pl_pct": -62.62,
-    "health_score": 20,
-    "total_recovery_if_sell": 272300.0,
+    "total_value": 319400.0,
+    "total_pl": -531500.0,
+    "total_pl_pct": -62.46,
+    "health_score": 25,
+    "total_recovery_if_sell": 296200.0,
     "expected_gain_3m": 0,
     "expected_gain_3m_high": 0
   },
@@ -16,17 +16,17 @@
       "name": "キタハマキャピタル",
       "avg_price": 28.0,
       "shares": 700,
-      "current": 11.0,
+      "current": 12.0,
       "cost_total": 19600.0,
-      "value_total": 7700.0,
+      "value_total": 8400.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-60.7%。元本回復に+155%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 7700.0,
+      "reason": "-57.1%。元本回復に+133%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 8400.0,
       "color": "red",
-      "pl_total": -11900.0,
-      "pl_pct": -60.71428571428571
+      "pl_total": -11200.0,
+      "pl_pct": -57.14285714285714
     },
     {
       "code": "2721",
@@ -84,16 +84,17 @@
       "name": "いちご",
       "avg_price": 356.0,
       "shares": 100,
-      "current": 458.0,
+      "current": 464.0,
       "cost_total": 35600.0,
-      "value_total": 45800.0,
-      "action": "HOLD_WATCH",
-      "label": "👀 保有・利確待ち",
-      "priority": 5,
-      "reason": "+28.7%。+30%到達でTRIM",
-      "color": "blue",
-      "pl_total": 10200.0,
-      "pl_pct": 28.651685393258425
+      "value_total": 46400.0,
+      "action": "TRIM_HALF",
+      "label": "💰 半分利確",
+      "priority": 3,
+      "reason": "+30.3%。NISA非課税利益を半分確定。残りで伸ばす",
+      "recover_amt": 23200.0,
+      "color": "green",
+      "pl_total": 10800.0,
+      "pl_pct": 30.337078651685395
     },
     {
       "code": "5103",
@@ -153,5 +154,5 @@
     }
   ],
   "recommended_buys": [],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約272,300円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約296,200円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
 }
