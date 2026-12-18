@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T12:04:07.274779+09:00",
+  "generated_at": "2026-12-18T15:01:58.451183+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 330770.0,
-    "total_pl": -520130.0,
-    "total_pl_pct": -61.13,
-    "health_score": 0,
-    "total_recovery_if_sell": 285370.0,
-    "expected_gain_3m": 4644.0,
-    "expected_gain_3m_high": 69908.0
+    "total_value": 312800.0,
+    "total_pl": -538100.0,
+    "total_pl_pct": -63.24,
+    "health_score": 20,
+    "total_recovery_if_sell": 267700.0,
+    "expected_gain_3m": 0,
+    "expected_gain_3m_high": 0
   },
   "judgments": [
     {
@@ -16,34 +16,34 @@
       "name": "キタハマキャピタル",
       "avg_price": 28.0,
       "shares": 700,
-      "current": 11.0,
+      "current": 12.0,
       "cost_total": 19600.0,
-      "value_total": 7700.0,
+      "value_total": 8400.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-60.7%。元本回復に+155%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 7700.0,
+      "reason": "-57.1%。元本回復に+133%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 8400.0,
       "color": "red",
-      "pl_total": -11900.0,
-      "pl_pct": -60.71428571428571
+      "pl_total": -11200.0,
+      "pl_pct": -57.14285714285714
     },
     {
       "code": "2721",
       "name": "JHD",
       "avg_price": 207.0,
       "shares": 2200,
-      "current": 90.0,
+      "current": 94.0,
       "cost_total": 455400.0,
-      "value_total": 198000.0,
+      "value_total": 206800.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-56.5%。元本回復に+130%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 198000.0,
+      "reason": "-54.6%。元本回復に+120%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 206800.0,
       "color": "red",
-      "pl_total": -257400.0,
-      "pl_pct": -56.52173913043478
+      "pl_total": -248600.0,
+      "pl_pct": -54.589371980676326
     },
     {
       "code": "3664",
@@ -80,54 +80,20 @@
       "pl_pct": -44.44444444444444
     },
     {
-      "code": "7201",
-      "name": "日産自",
-      "avg_price": 426.0,
-      "shares": 100,
-      "current": 229.7,
-      "cost_total": 42600.0,
-      "value_total": 22970.0,
-      "action": "SELL_ALL",
-      "label": "🚨 即損切り (全株)",
-      "priority": 1,
-      "reason": "-46.1%。元本回復に+85%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 22970.0,
-      "color": "red",
-      "pl_total": -19630.0,
-      "pl_pct": -46.079812206572775
-    },
-    {
-      "code": "7527",
-      "name": "システムソフト",
-      "avg_price": 78.0,
-      "shares": 100,
-      "current": 42.0,
-      "cost_total": 7800.0,
-      "value_total": 4200.0,
-      "action": "SELL_ALL",
-      "label": "🚨 即損切り (全株)",
-      "priority": 1,
-      "reason": "-46.2%。元本回復に+86%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 4200.0,
-      "color": "red",
-      "pl_total": -3600.0,
-      "pl_pct": -46.15384615384615
-    },
-    {
       "code": "2337",
       "name": "いちご",
       "avg_price": 356.0,
       "shares": 100,
-      "current": 454.0,
+      "current": 451.0,
       "cost_total": 35600.0,
-      "value_total": 45400.0,
+      "value_total": 45100.0,
       "action": "HOLD_WATCH",
       "label": "👀 保有・利確待ち",
       "priority": 5,
-      "reason": "+27.5%。+30%到達でTRIM",
+      "reason": "+26.7%。+30%到達でTRIM",
       "color": "blue",
-      "pl_total": 9800.0,
-      "pl_pct": 27.52808988764045
+      "pl_total": 9500.0,
+      "pl_pct": 26.685393258426966
     },
     {
       "code": "5103",
@@ -156,99 +122,36 @@
       "priority": 99,
       "reason": "価格データ取得不可",
       "color": "gray"
+    },
+    {
+      "code": "7201",
+      "name": "日産自",
+      "avg_price": 426.0,
+      "shares": 100,
+      "current": null,
+      "cost_total": 42600.0,
+      "value_total": 0,
+      "action": "DATA_NA",
+      "label": "❓ データ無し",
+      "priority": 99,
+      "reason": "価格データ取得不可",
+      "color": "gray"
+    },
+    {
+      "code": "7527",
+      "name": "システムソフト",
+      "avg_price": 78.0,
+      "shares": 100,
+      "current": null,
+      "cost_total": 7800.0,
+      "value_total": 0,
+      "action": "DATA_NA",
+      "label": "❓ データ無し",
+      "priority": 99,
+      "reason": "価格データ取得不可",
+      "color": "gray"
     }
   ],
-  "recommended_buys": [
-    {
-      "code": "6501",
-      "name": "日立製作所",
-      "tier": "S",
-      "category": "STOCKS_MAIN",
-      "current": 5748.0,
-      "forecast_3m_mid": 6021.0,
-      "forecast_3m_pct": 4.7,
-      "forecast_3m_high": 7430.0,
-      "forecast_3m_high_pct": 29.3,
-      "tags": [
-        "AI",
-        "電力",
-        "OpenAI提携"
-      ],
-      "summary": "OpenAI戦略提携、Lumada+17%、時価総額30兆円論",
-      "buy_shares": 12,
-      "invest_amt": 68976.0,
-      "estimated_3m_value": 72252.0,
-      "estimated_3m_value_high": 89160.0,
-      "expected_gain_3m": 3276.0,
-      "expected_gain_3m_high": 20184.0
-    },
-    {
-      "code": "6954",
-      "name": "ファナック",
-      "tier": "A",
-      "category": "STOCKS_MAIN",
-      "current": 5857.0,
-      "forecast_3m_mid": 5936.0,
-      "forecast_3m_pct": 1.3,
-      "forecast_3m_high": 7242.0,
-      "forecast_3m_high_pct": 23.7,
-      "tags": [
-        "ロボット",
-        "NVIDIA"
-      ],
-      "summary": "NVIDIAフィジカルAI提携、1000台超受注、米143億円投資",
-      "buy_shares": 12,
-      "invest_amt": 70284.0,
-      "estimated_3m_value": 71232.0,
-      "estimated_3m_value_high": 86904.0,
-      "expected_gain_3m": 948.0,
-      "expected_gain_3m_high": 16620.0
-    },
-    {
-      "code": "4568",
-      "name": "第一三共",
-      "tier": "A",
-      "category": "STOCKS_MAIN",
-      "current": 2938.5,
-      "forecast_3m_mid": 2977.0,
-      "forecast_3m_pct": 1.3,
-      "forecast_3m_high": 3689.0,
-      "forecast_3m_high_pct": 25.5,
-      "tags": [
-        "製薬",
-        "ADC"
-      ],
-      "summary": "エンハーツ大成功、ADC評価で株価3倍、アステラス逆転",
-      "buy_shares": 24,
-      "invest_amt": 70524.0,
-      "estimated_3m_value": 71448.0,
-      "estimated_3m_value_high": 88536.0,
-      "expected_gain_3m": 924.0,
-      "expected_gain_3m_high": 18012.0
-    },
-    {
-      "code": "6503",
-      "name": "三菱電機",
-      "tier": "A",
-      "category": "STOCKS_MAIN",
-      "current": 5061.0,
-      "forecast_3m_mid": 5025.0,
-      "forecast_3m_pct": -0.7,
-      "forecast_3m_high": 6139.0,
-      "forecast_3m_high_pct": 21.3,
-      "tags": [
-        "防衛",
-        "宇宙",
-        "DC"
-      ],
-      "summary": "防衛+AI+空調の複合、レーダー・衛星・DC空調",
-      "buy_shares": 14,
-      "invest_amt": 70854.0,
-      "estimated_3m_value": 70350.0,
-      "estimated_3m_value_high": 85946.0,
-      "expected_gain_3m": -504.0,
-      "expected_gain_3m_high": 15092.0
-    }
-  ],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約285,370円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+4,644円の利益期待. 高値ケースなら最大+69,908円."
+  "recommended_buys": [],
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約267,700円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
 }
