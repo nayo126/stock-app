@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T14:54:54.304477+09:00",
+  "generated_at": "2026-12-19T20:13:36.624738+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 308400.0,
-    "total_pl": -542500.0,
-    "total_pl_pct": -63.76,
-    "health_score": 20,
-    "total_recovery_if_sell": 264000.0,
-    "expected_gain_3m": 3574.0,
-    "expected_gain_3m_high": 61569.0
+    "total_value": 335550.0,
+    "total_pl": -515350.0,
+    "total_pl_pct": -60.57,
+    "health_score": 0,
+    "total_recovery_if_sell": 291150.0,
+    "expected_gain_3m": 3893.0,
+    "expected_gain_3m_high": 67368.0
   },
   "judgments": [
     {
@@ -80,6 +80,40 @@
       "pl_pct": -48.148148148148145
     },
     {
+      "code": "7201",
+      "name": "日産自",
+      "avg_price": 426.0,
+      "shares": 100,
+      "current": 228.5,
+      "cost_total": 42600.0,
+      "value_total": 22850.0,
+      "action": "SELL_ALL",
+      "label": "🚨 即損切り (全株)",
+      "priority": 1,
+      "reason": "-46.4%。元本回復に+86%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 22850.0,
+      "color": "red",
+      "pl_total": -19750.0,
+      "pl_pct": -46.36150234741784
+    },
+    {
+      "code": "7527",
+      "name": "システムソフト",
+      "avg_price": 78.0,
+      "shares": 100,
+      "current": 43.0,
+      "cost_total": 7800.0,
+      "value_total": 4300.0,
+      "action": "SELL_ALL",
+      "label": "🚨 即損切り (全株)",
+      "priority": 1,
+      "reason": "-44.9%。元本回復に+81%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 4300.0,
+      "color": "red",
+      "pl_total": -3500.0,
+      "pl_pct": -44.871794871794876
+    },
+    {
       "code": "2337",
       "name": "いちご",
       "avg_price": 356.0,
@@ -122,34 +156,6 @@
       "priority": 99,
       "reason": "価格データ取得不可",
       "color": "gray"
-    },
-    {
-      "code": "7201",
-      "name": "日産自",
-      "avg_price": 426.0,
-      "shares": 100,
-      "current": null,
-      "cost_total": 42600.0,
-      "value_total": 0,
-      "action": "DATA_NA",
-      "label": "❓ データ無し",
-      "priority": 99,
-      "reason": "価格データ取得不可",
-      "color": "gray"
-    },
-    {
-      "code": "7527",
-      "name": "システムソフト",
-      "avg_price": 78.0,
-      "shares": 100,
-      "current": null,
-      "cost_total": 7800.0,
-      "value_total": 0,
-      "action": "DATA_NA",
-      "label": "❓ データ無し",
-      "priority": 99,
-      "reason": "価格データ取得不可",
-      "color": "gray"
     }
   ],
   "recommended_buys": [
@@ -169,12 +175,12 @@
         "OpenAI提携"
       ],
       "summary": "OpenAI戦略提携、Lumada+17%、時価総額30兆円論",
-      "buy_shares": 11,
-      "invest_amt": 62579.0,
-      "estimated_3m_value": 64867.0,
-      "estimated_3m_value_high": 79970.0,
-      "expected_gain_3m": 2288.0,
-      "expected_gain_3m_high": 17391.0
+      "buy_shares": 12,
+      "invest_amt": 68268.0,
+      "estimated_3m_value": 70764.0,
+      "estimated_3m_value_high": 87240.0,
+      "expected_gain_3m": 2496.0,
+      "expected_gain_3m_high": 18972.0
     },
     {
       "code": "4568",
@@ -191,12 +197,12 @@
         "ADC"
       ],
       "summary": "エンハーツ大成功、ADC評価で株価3倍、アステラス逆転",
-      "buy_shares": 22,
-      "invest_amt": 65450.0,
-      "estimated_3m_value": 67144.0,
-      "estimated_3m_value_high": 83358.0,
-      "expected_gain_3m": 1694.0,
-      "expected_gain_3m_high": 17908.0
+      "buy_shares": 24,
+      "invest_amt": 71400.0,
+      "estimated_3m_value": 73248.0,
+      "estimated_3m_value_high": 90936.0,
+      "expected_gain_3m": 1848.0,
+      "expected_gain_3m_high": 19536.0
     },
     {
       "code": "6954",
@@ -213,12 +219,12 @@
         "NVIDIA"
       ],
       "summary": "NVIDIAフィジカルAI提携、1000台超受注、米143億円投資",
-      "buy_shares": 11,
-      "invest_amt": 63547.0,
-      "estimated_3m_value": 63503.0,
-      "estimated_3m_value_high": 77385.0,
-      "expected_gain_3m": -44.0,
-      "expected_gain_3m_high": 13838.0
+      "buy_shares": 12,
+      "invest_amt": 69324.0,
+      "estimated_3m_value": 69276.0,
+      "estimated_3m_value_high": 84420.0,
+      "expected_gain_3m": -48.0,
+      "expected_gain_3m_high": 15096.0
     },
     {
       "code": "1803",
@@ -235,13 +241,13 @@
         "DC"
       ],
       "summary": "営業利益+108.6%、DC建設、通期上方修正",
-      "buy_shares": 28,
-      "invest_amt": 64316.0,
-      "estimated_3m_value": 63952.0,
-      "estimated_3m_value_high": 76748.0,
-      "expected_gain_3m": -364.0,
-      "expected_gain_3m_high": 12432.0
+      "buy_shares": 31,
+      "invest_amt": 71207.0,
+      "estimated_3m_value": 70804.0,
+      "estimated_3m_value_high": 84971.0,
+      "expected_gain_3m": -403.0,
+      "expected_gain_3m_high": 13764.0
     }
   ],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約264,000円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+3,574円の利益期待. 高値ケースなら最大+61,569円."
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約291,150円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+3,893円の利益期待. 高値ケースなら最大+67,368円."
 }
