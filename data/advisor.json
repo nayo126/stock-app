@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T03:03:40.975944+09:00",
+  "generated_at": "2026-12-21T07:02:36.657902+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 335550.0,
-    "total_pl": -515350.0,
-    "total_pl_pct": -60.57,
-    "health_score": 0,
-    "total_recovery_if_sell": 291150.0,
+    "total_value": 308400.0,
+    "total_pl": -542500.0,
+    "total_pl_pct": -63.76,
+    "health_score": 20,
+    "total_recovery_if_sell": 264000.0,
     "expected_gain_3m": 0,
     "expected_gain_3m_high": 0
   },
@@ -80,40 +80,6 @@
       "pl_pct": -48.148148148148145
     },
     {
-      "code": "7201",
-      "name": "日産自",
-      "avg_price": 426.0,
-      "shares": 100,
-      "current": 228.5,
-      "cost_total": 42600.0,
-      "value_total": 22850.0,
-      "action": "SELL_ALL",
-      "label": "🚨 即損切り (全株)",
-      "priority": 1,
-      "reason": "-46.4%。元本回復に+86%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 22850.0,
-      "color": "red",
-      "pl_total": -19750.0,
-      "pl_pct": -46.36150234741784
-    },
-    {
-      "code": "7527",
-      "name": "システムソフト",
-      "avg_price": 78.0,
-      "shares": 100,
-      "current": 43.0,
-      "cost_total": 7800.0,
-      "value_total": 4300.0,
-      "action": "SELL_ALL",
-      "label": "🚨 即損切り (全株)",
-      "priority": 1,
-      "reason": "-44.9%。元本回復に+81%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 4300.0,
-      "color": "red",
-      "pl_total": -3500.0,
-      "pl_pct": -44.871794871794876
-    },
-    {
       "code": "2337",
       "name": "いちご",
       "avg_price": 356.0,
@@ -156,8 +122,36 @@
       "priority": 99,
       "reason": "価格データ取得不可",
       "color": "gray"
+    },
+    {
+      "code": "7201",
+      "name": "日産自",
+      "avg_price": 426.0,
+      "shares": 100,
+      "current": null,
+      "cost_total": 42600.0,
+      "value_total": 0,
+      "action": "DATA_NA",
+      "label": "❓ データ無し",
+      "priority": 99,
+      "reason": "価格データ取得不可",
+      "color": "gray"
+    },
+    {
+      "code": "7527",
+      "name": "システムソフト",
+      "avg_price": 78.0,
+      "shares": 100,
+      "current": null,
+      "cost_total": 7800.0,
+      "value_total": 0,
+      "action": "DATA_NA",
+      "label": "❓ データ無し",
+      "priority": 99,
+      "reason": "価格データ取得不可",
+      "color": "gray"
     }
   ],
   "recommended_buys": [],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約291,150円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約264,000円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
 }
