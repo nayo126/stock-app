@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T15:37:06.247621+09:00",
+  "generated_at": "2026-12-21T19:00:23.978476+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 327720.0,
-    "total_pl": -523180.0,
-    "total_pl_pct": -61.49,
+    "total_value": 330150.0,
+    "total_pl": -520750.0,
+    "total_pl_pct": -61.2,
     "health_score": 0,
-    "total_recovery_if_sell": 281920.0,
+    "total_recovery_if_sell": 284250.0,
     "expected_gain_3m": 0,
     "expected_gain_3m_high": 0
   },
@@ -16,17 +16,17 @@
       "name": "キタハマキャピタル",
       "avg_price": 28.0,
       "shares": 700,
-      "current": 12.0,
+      "current": 11.0,
       "cost_total": 19600.0,
-      "value_total": 8400.0,
+      "value_total": 7700.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-57.1%。元本回復に+133%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 8400.0,
+      "reason": "-60.7%。元本回復に+155%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 7700.0,
       "color": "red",
-      "pl_total": -11200.0,
-      "pl_pct": -57.14285714285714
+      "pl_total": -11900.0,
+      "pl_pct": -60.71428571428571
     },
     {
       "code": "2721",
@@ -67,50 +67,50 @@
       "name": "OTS",
       "avg_price": 27.0,
       "shares": 3000,
-      "current": 14.0,
+      "current": 15.0,
       "cost_total": 81000.0,
-      "value_total": 42000.0,
+      "value_total": 45000.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-48.1%。元本回復に+93%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 42000.0,
+      "reason": "-44.4%。元本回復に+80%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 45000.0,
       "color": "red",
-      "pl_total": -39000.0,
-      "pl_pct": -48.148148148148145
+      "pl_total": -36000.0,
+      "pl_pct": -44.44444444444444
     },
     {
       "code": "7201",
       "name": "日産自",
       "avg_price": 426.0,
       "shares": 100,
-      "current": 243.2,
+      "current": 243.5,
       "cost_total": 42600.0,
-      "value_total": 24320.0,
+      "value_total": 24350.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-42.9%。元本回復に+75%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 24320.0,
+      "reason": "-42.8%。元本回復に+75%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 24350.0,
       "color": "red",
-      "pl_total": -18280.0,
-      "pl_pct": -42.91079812206573
+      "pl_total": -18250.0,
+      "pl_pct": -42.840375586854464
     },
     {
       "code": "2337",
       "name": "いちご",
       "avg_price": 356.0,
       "shares": 100,
-      "current": 458.0,
+      "current": 459.0,
       "cost_total": 35600.0,
-      "value_total": 45800.0,
+      "value_total": 45900.0,
       "action": "HOLD_WATCH",
       "label": "👀 保有・利確待ち",
       "priority": 5,
-      "reason": "+28.7%。+30%到達でTRIM",
+      "reason": "+28.9%。+30%到達でTRIM",
       "color": "blue",
-      "pl_total": 10200.0,
-      "pl_pct": 28.651685393258425
+      "pl_total": 10300.0,
+      "pl_pct": 28.932584269662918
     },
     {
       "code": "5103",
@@ -156,5 +156,5 @@
     }
   ],
   "recommended_buys": [],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約281,920円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約284,250円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
 }
