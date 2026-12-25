@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T20:10:20.975374+09:00",
+  "generated_at": "2026-12-26T01:59:28.727015+09:00",
   "summary": {
     "total_cost": 850900.0,
-    "total_value": 310300.0,
-    "total_pl": -540600.0,
-    "total_pl_pct": -63.53,
+    "total_value": 330800.0,
+    "total_pl": -520100.0,
+    "total_pl_pct": -61.12,
     "health_score": 20,
-    "total_recovery_if_sell": 264800.0,
+    "total_recovery_if_sell": 285400.0,
     "expected_gain_3m": 0,
     "expected_gain_3m_high": 0
   },
@@ -33,17 +33,17 @@
       "name": "JHD",
       "avg_price": 207.0,
       "shares": 2200,
-      "current": 93.0,
+      "current": 101.0,
       "cost_total": 455400.0,
-      "value_total": 204600.0,
+      "value_total": 222200.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-55.1%。元本回復に+123%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 204600.0,
+      "reason": "-51.2%。元本回復に+105%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 222200.0,
       "color": "red",
-      "pl_total": -250800.0,
-      "pl_pct": -55.072463768115945
+      "pl_total": -233200.0,
+      "pl_pct": -51.20772946859904
     },
     {
       "code": "3664",
@@ -67,33 +67,33 @@
       "name": "OTS",
       "avg_price": 27.0,
       "shares": 3000,
-      "current": 15.0,
+      "current": 16.0,
       "cost_total": 81000.0,
-      "value_total": 45000.0,
+      "value_total": 48000.0,
       "action": "SELL_ALL",
       "label": "🚨 即損切り (全株)",
       "priority": 1,
-      "reason": "-44.4%。元本回復に+80%必要 (現実的不可能)。塩漬け脱出して資金転換",
-      "recover_amt": 45000.0,
+      "reason": "-40.7%。元本回復に+69%必要 (現実的不可能)。塩漬け脱出して資金転換",
+      "recover_amt": 48000.0,
       "color": "red",
-      "pl_total": -36000.0,
-      "pl_pct": -44.44444444444444
+      "pl_total": -33000.0,
+      "pl_pct": -40.74074074074074
     },
     {
       "code": "2337",
       "name": "いちご",
       "avg_price": 356.0,
       "shares": 100,
-      "current": 455.0,
+      "current": 454.0,
       "cost_total": 35600.0,
-      "value_total": 45500.0,
+      "value_total": 45400.0,
       "action": "HOLD_WATCH",
       "label": "👀 保有・利確待ち",
       "priority": 5,
-      "reason": "+27.8%。+30%到達でTRIM",
+      "reason": "+27.5%。+30%到達でTRIM",
       "color": "blue",
-      "pl_total": 9900.0,
-      "pl_pct": 27.808988764044944
+      "pl_total": 9800.0,
+      "pl_pct": 27.52808988764045
     },
     {
       "code": "5103",
@@ -153,5 +153,5 @@
     }
   ],
   "recommended_buys": [],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約264,800円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約285,400円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
 }
