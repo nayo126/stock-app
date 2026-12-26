@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:57:35.534010+09:00",
+  "generated_at": "2026-12-26T16:57:52.143493+09:00",
   "summary": {
     "total_cost": 850900.0,
     "total_value": 310300.0,
@@ -7,8 +7,8 @@
     "total_pl_pct": -63.53,
     "health_score": 20,
     "total_recovery_if_sell": 264800.0,
-    "expected_gain_3m": 0,
-    "expected_gain_3m_high": 0
+    "expected_gain_3m": 21458.0,
+    "expected_gain_3m_high": 79008.0
   },
   "judgments": [
     {
@@ -152,6 +152,96 @@
       "color": "gray"
     }
   ],
-  "recommended_buys": [],
-  "strategy": "1. 損切り推奨銘柄を全部売却 → 約264,800円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+0円の利益期待. 高値ケースなら最大+0円."
+  "recommended_buys": [
+    {
+      "code": "1803",
+      "name": "清水建設",
+      "tier": "S",
+      "category": "STOCKS_UNDER3000",
+      "current": 2393.5,
+      "forecast_3m_mid": 2677.0,
+      "forecast_3m_pct": 11.8,
+      "forecast_3m_high": 3176.0,
+      "forecast_3m_high_pct": 32.7,
+      "tags": [
+        "建設",
+        "DC"
+      ],
+      "summary": "営業利益+108.6%、DC建設、通期上方修正",
+      "buy_shares": 27,
+      "invest_amt": 64624.5,
+      "estimated_3m_value": 72279.0,
+      "estimated_3m_value_high": 85752.0,
+      "expected_gain_3m": 7654.5,
+      "expected_gain_3m_high": 21127.5
+    },
+    {
+      "code": "4568",
+      "name": "第一三共",
+      "tier": "A",
+      "category": "STOCKS_MAIN",
+      "current": 3025.0,
+      "forecast_3m_mid": 3272.0,
+      "forecast_3m_pct": 8.2,
+      "forecast_3m_high": 4052.0,
+      "forecast_3m_high_pct": 34.0,
+      "tags": [
+        "製薬",
+        "ADC"
+      ],
+      "summary": "エンハーツ大成功、ADC評価で株価3倍、アステラス逆転",
+      "buy_shares": 21,
+      "invest_amt": 63525.0,
+      "estimated_3m_value": 68712.0,
+      "estimated_3m_value_high": 85092.0,
+      "expected_gain_3m": 5187.0,
+      "expected_gain_3m_high": 21567.0
+    },
+    {
+      "code": "6501",
+      "name": "日立製作所",
+      "tier": "S",
+      "category": "STOCKS_MAIN",
+      "current": 5897.0,
+      "forecast_3m_mid": 6343.0,
+      "forecast_3m_pct": 7.6,
+      "forecast_3m_high": 7853.0,
+      "forecast_3m_high_pct": 33.2,
+      "tags": [
+        "AI",
+        "電力",
+        "OpenAI提携"
+      ],
+      "summary": "OpenAI戦略提携、Lumada+17%、時価総額30兆円論",
+      "buy_shares": 11,
+      "invest_amt": 64867.0,
+      "estimated_3m_value": 69773.0,
+      "estimated_3m_value_high": 86383.0,
+      "expected_gain_3m": 4906.0,
+      "expected_gain_3m_high": 21516.0
+    },
+    {
+      "code": "8001",
+      "name": "伊藤忠商事",
+      "tier": "A",
+      "category": "STOCKS_UNDER3000",
+      "current": 2330.5,
+      "forecast_3m_mid": 2463.0,
+      "forecast_3m_pct": 5.7,
+      "forecast_3m_high": 2859.0,
+      "forecast_3m_high_pct": 22.7,
+      "tags": [
+        "商社",
+        "累進配当"
+      ],
+      "summary": "バフェット長期保有、累進配当、総還元性向40%",
+      "buy_shares": 28,
+      "invest_amt": 65254.0,
+      "estimated_3m_value": 68964.0,
+      "estimated_3m_value_high": 80052.0,
+      "expected_gain_3m": 3710.0,
+      "expected_gain_3m_high": 14798.0
+    }
+  ],
+  "strategy": "1. 損切り推奨銘柄を全部売却 → 約264,800円回収. 2. 推奨tier S/A銘柄に分散投資. 3. 3ヶ月後中央予想で約+21,458円の利益期待. 高値ケースなら最大+79,008円."
 }
